@@ -1,0 +1,3 @@
+# Sem dependências externas: o sistema usa apenas a biblioteca padrão do Python.
+# Opcional (para rodar os testes com pytest em vez de unittest):
+# pytest>=7

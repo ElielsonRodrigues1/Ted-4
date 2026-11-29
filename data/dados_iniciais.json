@@ -1,0 +1,49 @@
+{
+  "clientes": [
+    {"tipo": "PJ", "nome": "Mercearia Santa Luzia Ltda", "documento": "11222333000181", "email": "financeiro@santaluzia.com.br"},
+    {"tipo": "PF", "nome": "Ana Beatriz Souza", "documento": "12345678909", "email": "ana.souza@exemplo.com"},
+    {"tipo": "PJ", "nome": "Transportes Cerrado S.A.", "documento": "44555666000181", "email": "contato@transcerrado.com.br"},
+    {"tipo": "PF", "nome": "João Pedro da Silva", "documento": "98765432100", "email": ""},
+    {"tipo": "PJ", "nome": "Agropecuária Boa Vista Ltda", "documento": "77888999000181", "email": "adm@boavista.agr.br"}
+  ],
+  "contratos": [
+    {
+      "codigo": "CT-001", "cliente": "11222333000181", "descricao": "Assessoria contábil mensal",
+      "valor_total": "12000.00", "data_inicio": "2026-08-01",
+      "quantidade_parcelas": 6, "primeiro_vencimento": "2026-08-10",
+      "baixas": [
+        {"parcela": 1, "valor": "2000.00", "data": "2026-08-10"},
+        {"parcela": 2, "valor": "2000.00", "data": "2026-09-11"},
+        {"parcela": 3, "valor": "1000.00", "data": "2026-10-15"}
+      ]
+    },
+    {
+      "codigo": "CT-002", "cliente": "12345678909", "descricao": "Consultoria tributária",
+      "valor_total": "4500.00", "data_inicio": "2026-10-01",
+      "quantidade_parcelas": 3, "primeiro_vencimento": "2026-11-30"
+    },
+    {
+      "codigo": "CT-003", "cliente": "44555666000181", "descricao": "Consultoria financeira trimestral",
+      "valor_total": "9000.00", "data_inicio": "2026-09-01",
+      "quantidade_parcelas": 3, "primeiro_vencimento": "2026-09-15",
+      "baixas": [
+        {"parcela": 1, "valor": "3000.00", "data": "2026-09-15"},
+        {"parcela": 2, "valor": "3000.00", "data": "2026-10-14"},
+        {"parcela": 3, "valor": "3000.00", "data": "2026-11-13"}
+      ],
+      "acao": "encerrar"
+    },
+    {
+      "codigo": "CT-004", "cliente": "98765432100", "descricao": "Abertura de empresa",
+      "valor_total": "2500.00", "data_inicio": "2026-11-20",
+      "quantidade_parcelas": 2, "primeiro_vencimento": "2026-12-05",
+      "baixas": [{"parcela": 1, "valor": "500.00", "data": "2026-11-25"}]
+    },
+    {
+      "codigo": "CT-005", "cliente": "77888999000181", "descricao": "Folha de pagamento e obrigações acessórias",
+      "valor_total": "6000.00", "data_inicio": "2026-11-01",
+      "quantidade_parcelas": 4, "primeiro_vencimento": "2026-12-01",
+      "acao": "suspender"
+    }
+  ]
+}
