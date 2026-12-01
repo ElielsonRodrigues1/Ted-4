@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Ted-4
 Sistema Orientado a Objetos com Testes de Unidade
 Grupo composto pelos alunos Elielson Rodrigues,Luis Henrique, Victor Guilherme e Carlos victo.
@@ -102,4 +101,3 @@ são gravadas dentro do contrato (composição).
 - Fluxo de caixa projetado considera apenas contratos **ativos**, por mês de vencimento, com previsto, recebido, a vencer, vencido e saldo acumulado.
 
 Detalhes e rastreabilidade com a modelagem: [`docs/RASTREABILIDADE.md`](docs/RASTREABILIDADE.md).
->>>>>>> ed63940 (first commit)
